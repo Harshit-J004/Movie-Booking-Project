@@ -92,7 +92,7 @@ Theaters -> Halls -> Shows <- Movies
 
 ## Deployment Instructions
 
-### Deploy on Railway (Recommended - Free Tier)
+### Deploy on Railway 
 
 1. **Create Railway account**: Visit [railway.app](https://railway.app)
 
@@ -113,15 +113,6 @@ git push -u origin main
    - Railway will auto-deploy your FastAPI app
    - Your API will be live at: `https://your-app-name.railway.app`
 
-### Alternative: Deploy on Render
-
-```bash
-# Create account at render.com
-# Create new Web Service
-# Connect GitHub repo
-# Build command: pip install -r requirements.txt
-# Start command: uvicorn main:app --host 0.0.0.0 --port $PORT
-```
 
 ## Project Structure
 
@@ -143,5 +134,6 @@ movie-booking-system/
 -> **Interactive API docs** - Auto-generated Swagger UI at `/docs`
 -> **Flexible seating** - Configurable rows and seats per hall
 -> **Alternative recommendations** - Suggests other shows when seats unavailable
+
 
 **Built with FastAPI + SQLAlchemy + SQLite for optimal performance and simplicity.**
